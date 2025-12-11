@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/pieush/Desktop/Root/Work/Courses/ML OPS SERIES/Ml-flow/mlruns/1/models/m-b40822f2c9044f318b3e8957936c9046/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.4
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+mlflow_version: 3.7.0
+model_id: m-b40822f2c9044f318b3e8957936c9046
+model_size_bytes: 11617
+model_uuid: m-b40822f2c9044f318b3e8957936c9046
+prompts: null
+run_id: 5f1c2b061b7a448490725567b6b31600
+utc_time_created: '2025-12-11 10:28:50.192816'
